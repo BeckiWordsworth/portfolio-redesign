@@ -1,0 +1,261 @@
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  min-height: 640px;
+  background: var(--color-navy);
+}
+
+.heroImageWrap {
+  position: relative;
+  background: var(--color-navy-deep);
+  padding: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.orbit {
+  position: absolute;
+  top: 60px;
+  left: 60px;
+  width: 70px;
+  height: 70px;
+  border: 1.5px solid oklch(68% 0.16 40 / 0.4);
+  border-radius: 50%;
+  animation: orbit 18s linear infinite;
+}
+
+.dot {
+  position: absolute;
+  bottom: 80px;
+  right: 60px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: oklch(68% 0.11 190 / 0.6);
+}
+
+.heroImage {
+  width: 100%;
+  max-width: 420px;
+  height: 460px;
+  object-fit: cover;
+  border-radius: 18px;
+  position: relative;
+}
+
+.heroCopy {
+  padding: 80px 72px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.wave {
+  font-family: var(--font-hand);
+  font-size: 30px;
+  color: var(--color-accent-script);
+  font-weight: 700;
+}
+
+.headline {
+  font-size: 52px;
+  line-height: 1.12;
+  font-weight: 700;
+  color: var(--color-on-navy-strong);
+  max-width: 620px;
+}
+
+.accent {
+  color: var(--color-accent);
+}
+
+.subhead {
+  font-size: 19px;
+  line-height: 1.6;
+  color: var(--color-on-navy-muted);
+  max-width: 520px;
+}
+
+.chips {
+  display: flex;
+  gap: 14px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.chip {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  padding: 7px 14px;
+  border-radius: 100px;
+  background: var(--color-chip-bg);
+  color: var(--color-on-navy);
+  border: 1px solid var(--color-chip-border);
+}
+
+.ctas {
+  display: flex;
+  gap: 20px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.primaryCta {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--color-navy);
+  background: var(--color-accent);
+  padding: 13px 26px;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: background 0.15s ease;
+}
+
+.primaryCta:hover {
+  background: var(--color-accent-hover);
+}
+
+.secondaryCta {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--color-on-navy-strong);
+  padding: 13px 6px;
+  font-size: 15px;
+  transition: color 0.15s ease;
+}
+
+.secondaryCta:hover {
+  color: var(--color-accent);
+}
+
+.sectionWide {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 40px 0;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 32px;
+  gap: 16px;
+}
+
+.sectionTitle {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.sectionTitleSm {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.sectionLink {
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--color-accent-strong);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.sectionLink:hover {
+  color: var(--color-accent-strong-hover);
+}
+
+.sectionLinkTeal {
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--color-teal-strong);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.sectionLinkTeal:hover {
+  color: var(--color-teal-strong-hover);
+}
+
+.projectGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.twoCol {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+.listRow {
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 18px;
+  padding: 18px 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.listRowNoGrid {
+  cursor: pointer;
+  display: block;
+  padding: 18px 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.listYearTeal {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--color-teal-strong);
+}
+
+.listTitle {
+  font-weight: 600;
+  font-size: 15.5px;
+}
+
+.listSub {
+  color: var(--color-muted);
+  font-size: 13.5px;
+  margin-top: 3px;
+}
+
+.listDate {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--color-muted-2);
+  margin-top: 6px;
+}
+
+@media (max-width: 860px) {
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+  .heroImageWrap {
+    padding: 32px;
+  }
+  .heroImage {
+    height: 320px;
+  }
+  .heroCopy {
+    padding: 48px 32px;
+  }
+  .headline {
+    font-size: 36px;
+  }
+  .projectGrid {
+    grid-template-columns: 1fr;
+  }
+  .twoCol {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}

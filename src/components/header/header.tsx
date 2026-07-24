@@ -2,10 +2,10 @@ import { NavLink } from "react-router-dom";
 import styles from "./header.module.css";
 
 const links = [
+  { to: "/about", label: "about" },
   { to: "/projects", label: "projects" },
   { to: "/talks", label: "talks" },
   { to: "/writing", label: "writing" },
-  { to: "/about", label: "cv / about" },
   { to: "/research", label: "research" },
   { to: "/contact", label: "contact" },
 ];
