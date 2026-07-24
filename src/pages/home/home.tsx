@@ -3,10 +3,6 @@ import heroImage from "../../assets/hero.jpg";
 import styles from "./home.module.css";
 
 export default function Home() {
-  // const featuredProjects = projects.slice(0, 2);
-  // const featuredTalks = talks.slice(0, 3);
-  // const featuredArticles = articles.slice(0, 3);
-
   return (
     <div>
       <div className={styles.hero}>
@@ -47,11 +43,7 @@ export default function Home() {
             see all projects →
           </Link>
         </div>
-        <div className={styles.projectGrid}>
-          {/* {featuredProjects.map((project) => (
-            <ProjectCard key={project.id} project={project} linkTo="/projects" />
-          ))} */}
-        </div>
+        <div className={styles.projectGrid}></div>
       </div>
 
       <div className={styles.twoCol}>
@@ -62,15 +54,6 @@ export default function Home() {
               all talks →
             </Link>
           </div>
-          {/* {featuredTalks.map((talk) => (
-            <Link to="/talks" key={`${talk.year}-${talk.title}`} className={styles.listRow}>
-              <div className={styles.listYearTeal}>{talk.year}</div>
-              <div>
-                <div className={styles.listTitle}>{talk.title}</div>
-                <div className={styles.listSub}>{talk.venue}</div>
-              </div>
-            </Link>
-          ))} */}
         </div>
         <div>
           <div className={styles.sectionHeader}>
@@ -79,13 +62,6 @@ export default function Home() {
               all writing →
             </Link>
           </div>
-          {/* {featuredArticles.map((article) => (
-            <Link to="/writing" key={article.title + article.date} className={styles.listRowNoGrid}>
-              <div className={styles.listTitle}>{article.title}</div>
-              <div className={styles.listSub}>{article.desc}</div>
-              <div className={styles.listDate}>{article.date}</div>
-            </Link>
-          ))} */}
         </div>
       </div>
     </div>
