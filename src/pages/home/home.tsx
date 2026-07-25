@@ -1,8 +1,12 @@
 import { Link } from "react-router-dom";
 import heroImage from "../../assets/hero.jpg";
+import { projects } from "../../data/projects";
+import ProjectCard from "../../components/projectcard/projectcard";
 import styles from "./home.module.css";
 
 export default function Home() {
+  const featuredProjects = projects.slice(0, 2);
+
   return (
     <div>
       <div className={styles.hero}>
@@ -14,11 +18,12 @@ export default function Home() {
         <div className={styles.heroCopy}>
           <div className={styles.wave}>👋 hi, I'm Becki</div>
           <h1 className={styles.headline}>
-            I build systems, lead teams, and still think like a <span className={styles.accent}>scientist</span>.
+            I build <span className={styles.accent}>systems</span>, lead <span className={styles.accent}>teams</span>,
+            and still think like a <span className={styles.accent}>scientist</span>.
           </h1>
           <p className={styles.subhead}>
             Software developer & engineering leader with a PhD in physics. Currently CTO at Meela - writing on Medium
-            and talking about engineering leadership on the side.
+            and talking about engineering on the side.
           </p>
           <div className={styles.chips}>
             <span className={styles.chip}>PhD, Physics</span>
@@ -43,7 +48,11 @@ export default function Home() {
             see all projects →
           </Link>
         </div>
-        <div className={styles.projectGrid}></div>
+        <div className={styles.projectGrid}>
+          {featuredProjects.map((project) => (
+            <ProjectCard key={project.id} project={project} linkTo="/projects" />
+          ))}
+        </div>
       </div>
 
       <div className={styles.twoCol}>

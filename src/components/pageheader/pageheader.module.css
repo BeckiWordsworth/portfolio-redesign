@@ -1,0 +1,20 @@
+.kicker,
+.kickerTeal {
+  font-family: var(--font-hand);
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.kicker {
+  color: var(--color-accent-soft);
+}
+
+.kickerTeal {
+  color: var(--color-teal-soft);
+}
+
+.title {
+  font-size: 40px;
+  font-weight: 700;
+  margin: 6px 0 28px;
+}
