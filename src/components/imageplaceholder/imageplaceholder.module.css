@@ -1,0 +1,28 @@
+.placeholder {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: repeating-linear-gradient(
+    135deg,
+    oklch(95% 0.012 85),
+    oklch(95% 0.012 85) 10px,
+    oklch(93% 0.012 85) 10px,
+    oklch(93% 0.012 85) 20px
+  );
+  border-bottom: 1px solid var(--color-border);
+}
+
+.image {
+  width: 100%;
+  object-fit: cover;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--color-muted-2);
+  padding: 0 16px;
+}

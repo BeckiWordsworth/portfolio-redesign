@@ -7,6 +7,7 @@ export interface TimelineItem {
 export interface Project {
   id: string;
   imgPlaceholder: string;
+  image?: string;
   title: string;
   desc: string;
   tags: string[];

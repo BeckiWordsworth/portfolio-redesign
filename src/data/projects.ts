@@ -1,9 +1,11 @@
 import type { Project } from "./types";
+import physicsHero from "../assets/physics-hero.jpg";
 
 export const projects: Project[] = [
   {
     id: "proj-1",
-    imgPlaceholder: "src/assets/physics-hero.jpg",
+    imgPlaceholder: "screenshot: physics game",
+    image: physicsHero,
     title: "Physics game",
     desc: "Physics quizzes with added gamification and data visualisation",
     tags: ["React", "Node", "MongoDB"],
