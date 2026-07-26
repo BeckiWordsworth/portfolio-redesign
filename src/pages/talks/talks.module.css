@@ -1,0 +1,32 @@
+.row {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 24px;
+  padding: 24px 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.year {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--color-teal-strong);
+  padding-top: 2px;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 17px;
+}
+
+.venue {
+  color: var(--color-muted);
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+@media (max-width: 480px) {
+  .row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}
