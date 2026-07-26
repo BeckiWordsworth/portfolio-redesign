@@ -17,12 +17,14 @@ export interface Talk {
   year: string;
   title: string;
   venue: string;
+  image?: string;
 }
 
 export interface Article {
   title: string;
   desc: string;
-  date: string;
+  date?: string;
+  mediumUrl: string;
 }
 
 export interface Publication {

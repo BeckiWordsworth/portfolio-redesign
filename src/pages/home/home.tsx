@@ -2,12 +2,14 @@ import { Link } from "react-router-dom";
 import heroImage from "../../assets/hero.jpg";
 import { projects } from "../../data/projects";
 import { talks } from "../../data/talks";
+import { articles } from "../../data/articles";
 import ProjectCard from "../../components/projectcard/projectcard";
 import styles from "./home.module.css";
 
 export default function Home() {
   const featuredProjects = projects.slice(0, 2);
   const featuredTalks = talks.slice(0, 3);
+  const featuredArticles = articles.slice(0, 3);
 
   return (
     <div>
@@ -82,6 +84,13 @@ export default function Home() {
               all writing →
             </Link>
           </div>
+          {featuredArticles.map((article) => (
+            <Link to="/writing" key={article.title + article.date} className={styles.listRowNoGrid}>
+              <div className={styles.listTitle}>{article.title}</div>
+              <div className={styles.listSub}>{article.desc}</div>
+              <div className={styles.listDate}>{article.date}</div>
+            </Link>
+          ))}
         </div>
       </div>
     </div>
