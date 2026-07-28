@@ -1,0 +1,79 @@
+.paragraph {
+  font-size: 18px;
+  line-height: 1.75;
+  color: oklch(30% 0.02 260);
+}
+
+.thesisCard {
+  background: var(--color-navy);
+  border-radius: 16px;
+  padding: 36px;
+  margin: 40px 0;
+  color: var(--color-on-navy-strong);
+}
+
+.thesisKicker {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--color-teal-line);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.thesisTitle {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 600;
+  margin: 10px 0 6px;
+}
+
+.thesisMeta {
+  font-size: 14px;
+  color: var(--color-on-navy-dim);
+  margin-bottom: 18px;
+}
+
+.thesisAbstract {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--color-on-navy);
+}
+
+.sectionTitle {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 56px 0 20px;
+}
+
+.interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 56px;
+}
+
+.interestTag {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  padding: 8px 16px;
+  border-radius: 100px;
+  border: 1px solid var(--color-teal-line);
+  color: var(--color-teal-text);
+}
+
+.pubRow {
+  padding: 18px 0;
+  border-top: 1px solid var(--color-border);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.pubTitle {
+  font-weight: 600;
+}
+
+.pubMeta {
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
