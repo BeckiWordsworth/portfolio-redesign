@@ -1,5 +1,6 @@
 import PageHeader from "../../components/pageheader/pageheader";
 import { articles } from "../../data/articles";
+import ImagePlaceholder from "../../components/imageplaceholder/imageplaceholder";
 import styles from "./Writing.module.css";
 
 export default function Writing() {
@@ -14,9 +15,14 @@ export default function Writing() {
       </p>
       {articles.map((article) => (
         <div key={article.title + article.date} className={styles.row}>
-          <div className={styles.title}>{article.title}</div>
-          <div className={styles.desc}>{article.desc}</div>
-          <div className={styles.date}>{article.date}</div>
+          <div className={styles.thumb}>
+            <ImagePlaceholder label="medium" image={article.image} height={72} />
+          </div>
+          <div className={styles.content}>
+            <div className={styles.title}>{article.title}</div>
+            <div className={styles.desc}>{article.desc}</div>
+            <div className={styles.date}>{article.date}</div>
+          </div>
         </div>
       ))}
     </div>

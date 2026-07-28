@@ -1,4 +1,8 @@
 import type { Article } from "./types";
+import velocityVsType from "../assets/velocityvstype.webp";
+import ownership from "../assets/Ownership.webp";
+import goodUx from "../assets/GoodUX.webp";
+import modular from "../assets/modular.webp";
 
 export const articles: Article[] = [
   {
@@ -7,12 +11,24 @@ export const articles: Article[] = [
       "https://medium.com/@becki.wordsworth/type-safety-vs-velocity-lessons-from-using-rust-at-a-startup-a383204398a3",
     desc: "Exploring the trade-off between type safety and development speed through the lens of using Rust at a startup. We reflect on the real-world challenges of balancing Rust’s powerful guarantees with the need to move quickly in fast-paced environments.",
     date: "Mar 2026",
+    image: velocityVsType,
   },
   {
-    title: "Navigating Technical Debt as an Engineering Leader",
-    mediumUrl: "https://medium.com/@becki.wordsworth/navigating-technical-debt-as-a-engineering-leader-eaca48a84cc1",
-    desc: "Technical Debt. Whatever your role, it’s probably a term that fills you with dread. While we have all worked with it in one capacity or another, as an engineering leader, it’s your job to navigate the challenges and build strategies for managing technical debt effectively, so everyone can have fewer sleepless nights!",
-    date: "Feb 2026",
+    title: "When “Good UX” Isn’t Enough",
+    mediumUrl:
+      "https://medium.com/@becki.wordsworth/type-safety-vs-velocity-lessons-from-using-rust-at-a-startup-a383204398a3",
+    desc: "Most software is designed for efficiency but When you’re building in a mental health context, that model doesn't always fit.",
+    date: "June 2026",
+    image: goodUx,
+  },
+
+  {
+    title: "The Case for the Modular Monolith in Modern Software Architecture",
+    mediumUrl:
+      "https://medium.com/@becki.wordsworth/the-case-for-the-modular-monolith-in-modern-software-architecture-6556d6ebfc66",
+    desc: 'Microservices promise scalability and flexibility, but adopting distributed systems too early often leads to unnecessary complexity and 	"distributed monoliths." A Modular Monolith offers a pragmatic middle ground by enforcing clear module boundaries within a single application, enabling teams to deliver value faster while remaining ready to evolve into microservices when the need—and organisational maturity—truly exists.',
+    image: modular,
+    date: "Aug 2024",
   },
   {
     title: "Cracking the Code: Navigating the First Week as a Junior Developer",

@@ -25,6 +25,7 @@ export interface Article {
   desc: string;
   date?: string;
   mediumUrl: string;
+  image?: string;
 }
 
 export interface Publication {
