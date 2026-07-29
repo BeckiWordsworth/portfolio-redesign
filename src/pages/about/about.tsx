@@ -8,8 +8,8 @@ export default function About() {
       <PageHeader kicker="about me">From lab notebooks to codebases</PageHeader>
       <p className={styles.paragraph}>
         I'm a software developer and engineering leader with a background in physics research. After a PhD spent buried
-        in data and error bars, I traded the lab for the terminal — bootcamp survivor, career-switcher, still a
-        scientist at heart.
+        in data and error bars, I traded the lab for the terminal - career-switcher, data obsessed, still a scientist at
+        heart.
       </p>
       <p className={styles.paragraph}>
         Today I lead engineering at Meela, building technology that helps people find the right therapist. I'm the
