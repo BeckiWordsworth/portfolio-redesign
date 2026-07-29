@@ -2,7 +2,9 @@ import type { Article } from "./types";
 import velocityVsType from "../assets/velocityvstype.webp";
 import ownership from "../assets/Ownership.webp";
 import goodUx from "../assets/GoodUX.webp";
+import compliance from "../assets/compliance.webp";
 import modular from "../assets/modular.webp";
+import help from "../assets/help.webp";
 
 export const articles: Article[] = [
   {
@@ -18,7 +20,7 @@ export const articles: Article[] = [
     mediumUrl:
       "https://medium.com/@becki.wordsworth/type-safety-vs-velocity-lessons-from-using-rust-at-a-startup-a383204398a3",
     desc: "Most software is designed for efficiency but When you’re building in a mental health context, that model doesn't always fit.",
-    date: "June 2026",
+    date: "Jun 2026",
     image: goodUx,
   },
 
@@ -34,7 +36,16 @@ export const articles: Article[] = [
     title: "Navigating Technical Debt as an Engineering Leader",
     mediumUrl: "https://medium.com/@becki.wordsworth/navigating-technical-debt-as-a-engineering-leader-eaca48a84cc1",
     desc: "Technical Debt. Whatever your role, it’s probably a term that fills you with dread. While we have all worked with it in one capacity or another, as an engineering leader, it’s your job to navigate the challenges and build strategies for managing technical debt effectively, so everyone can have fewer sleepless nights!",
-    date: "2025",
+    image: help,
+    date: "Mar 2024",
+  },
+  {
+    title: "Compliance Without Compromise: Building Agile, High-Quality Products in Regulated Environments",
+    mediumUrl:
+      "https://medium.com/@becki.wordsworth/compliance-without-compromise-building-agile-high-quality-products-in-regulated-environments-e16050db6a44",
+    desc: "Compliance Without Compromise: Building Agile, High-Quality Products in Regulated Environments",
+    image: compliance,
+    date: "Mar 2025",
   },
   {
     title: "Cracking the Code: Navigating the First Week as a Junior Developer",
