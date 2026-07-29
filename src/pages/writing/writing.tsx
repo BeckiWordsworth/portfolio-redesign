@@ -8,7 +8,7 @@ export default function Writing() {
     <div className="page">
       <PageHeader kicker="writing">Notes from Medium</PageHeader>
       <p className={styles.intro}>
-        Longer thoughts on engineering leadership, data and building teams —{" "}
+        Longer thoughts on engineering leadership, data and building teams -{" "}
         <a href="https://medium.com/@becki.wordsworth" target="_blank" rel="noreferrer" className={styles.mediumLink}>
           read more on Medium ↗
         </a>

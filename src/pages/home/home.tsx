@@ -8,7 +8,7 @@ import styles from "./home.module.css";
 
 export default function Home() {
   const featuredProjects = projects.slice(0, 2);
-  const featuredTalks = talks.slice(0, 3);
+  const featuredTalks = talks.slice(0, 4);
   const featuredArticles = articles.slice(0, 3);
 
   return (

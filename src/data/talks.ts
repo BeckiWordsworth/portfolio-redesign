@@ -1,17 +1,54 @@
 import type { Talk } from "./types";
+import data from "../assets/DataInnovation2025.jpg";
+import wids from "../assets/WiDSMarch2024.jpeg";
+import witr from "../assets/regatta2023.jpeg";
+import linkedin from "../assets/technigolinkedin.JPEG";
+import confidence from "../assets/confidence.jpg";
+import sthlm from "../assets/sthlm.jpeg";
+import openhack from "../assets/openhack.jpeg";
 
 export const talks: Talk[] = [
   {
+    year: "Oct 2025",
+    title: "Building Confidence in Code: The Journey, One Step at a Time",
+    image: confidence,
+    venue: "Tjejer kodar's 10-year birthday event",
+  },
+  {
     year: "May 2025",
     title: "Handling Big Data Without Big Problems: Designing Scalable Web Architecture for Complex Data",
+    image: data,
     venue: "Data Innovation Summit",
   },
+
   {
     year: "March 2024",
     title: "Transparency in Innovation - Using Explainable AI (XAI) to Navigate Challenges in Drug Development",
+    image: wids,
     venue: "Women in Data Science Conference",
   },
-  { year: "2026", title: "Facilitator", venue: "CTO Craft Conversations Roadshow" },
-  { year: "2025", title: "[Talk title placeholder]", venue: "LeadDev Meetup, Stockholm" },
-  { year: "2023", title: "[Talk title placeholder]", venue: "sthlm.js Meetup" },
+  {
+    year: "Oct 2023",
+    title: "The Genie in the Bottle: The Ethics of Generative AI",
+    image: witr,
+    venue: "Women in Tech Regatta Conference",
+  },
+  {
+    year: "1-2 times a year",
+    title: "Unlock your Linkedin potential: Tips and tricks to attract more recruiters",
+    image: linkedin,
+    venue: "Technigo Guest Lecturer",
+  },
+  {
+    year: "2019-present",
+    title: "Event Organiser: Running Stockholm's biggest Javascript Meetup",
+    venue: "sthlm.js Meetup",
+    image: sthlm,
+  },
+  {
+    year: "2018 & 2019",
+    title: "Openhack Hackathon - Organiser of 48 hour event with over 100 participants in Stockholm",
+    venue: "Openhack: Hack for Humanity",
+    image: openhack,
+  },
 ];
