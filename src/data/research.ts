@@ -28,14 +28,13 @@ export const publications: Publication[] = [
     year: "2013",
   },
   {
-    title:
-      "Development of a haemodynamic model to examine the independent effects of pressure and stretch on human endothelial cells",
+    title: "Seperating the effects of hydrostatic pressure and cellular strain: developmnt of an in vitro model system",
     venue: "Conference: 7th European Biophysics Congress",
     year: "2009",
   },
   {
-    title: "Properties of Touch Receptors in the Skin",
-    venue: "Conference: ",
+    title: "Hyperinsulinaemia incrases free fatty acid uptake in human brain microvasular endothelial cells",
+    venue: "Conference: 57th British Microcirculation Society",
     year: "2007",
   },
 ];
