@@ -1,0 +1,30 @@
+.page {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 100px 40px 140px;
+  text-align: center;
+}
+
+.intro {
+  font-size: 17px;
+  line-height: 1.7;
+  color: oklch(30% 0.02 260);
+  margin-bottom: 36px;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: center;
+  font-size: 16px;
+}
+
+.link {
+  color: var(--color-ink);
+  transition: color 0.15s ease;
+}
+
+.link:hover {
+  color: var(--color-accent-soft);
+}

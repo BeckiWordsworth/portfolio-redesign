@@ -6,6 +6,7 @@ import Research from "./pages/research/research";
 import Talks from "./pages/talks/talks";
 import Layout from "./components/layout";
 import Projects from "./pages/projects/projects";
+import Contact from "./pages/contact/contact";
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
           <Route path="talks" element={<Talks />} />
           <Route path="projects" element={<Projects />} />
           <Route path="research" element={<Research />} />
+          <Route path="contact" element={<Contact />} />
         </Route>
       </Routes>
     </>
