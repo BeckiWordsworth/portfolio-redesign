@@ -2,7 +2,7 @@ import type { Talk } from "./types";
 import data from "../assets/DataInnovation2025.jpg";
 import wids from "../assets/WiDSMarch2024.jpeg";
 import witr from "../assets/regatta2023.jpeg";
-import linkedin from "../assets/technigolinkedin.JPEG";
+import linkedin from "../assets/technigolinkedin.jpeg";
 import confidence from "../assets/confidence.jpg";
 import sthlm from "../assets/sthlm.jpeg";
 import openhack from "../assets/openhack.jpeg";

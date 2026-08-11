@@ -9,3 +9,9 @@
     grid-template-columns: 1fr;
   }
 }
+
+.intro {
+  font-size: 16px;
+  color: var(--color-muted);
+  margin-bottom: 44px;
+}
