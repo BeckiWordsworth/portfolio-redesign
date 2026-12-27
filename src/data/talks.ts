@@ -6,8 +6,22 @@ import linkedin from "../assets/technigolinkedin.jpeg";
 import confidence from "../assets/confidence.jpg";
 import sthlm from "../assets/sthlm.jpeg";
 import openhack from "../assets/openhack.jpeg";
+import craftcon from "../assets/craftcon.jpg";
+import conversations from "../assets/conversations.jpg";
 
 export const talks: Talk[] = [
+  {
+    year: "Oct 2026",
+    title: "The Hidden Cost of Micro-Decisions: Building Scalable Decision Pipelines for Technology Leaders",
+    image: conversations,
+    venue: "CTO Craft Conversations",
+  },
+  {
+    year: "Sept 2026",
+    title: "The Hard Calls: Leadership, Missteps, and What You Don't Say Out Loud",
+    image: craftcon,
+    venue: "CTO Craft Con: Amsterdam",
+  },
   {
     year: "Oct 2025",
     title: "Building Confidence in Code: The Journey, One Step at a Time",
