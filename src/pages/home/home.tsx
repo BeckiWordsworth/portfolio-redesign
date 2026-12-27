@@ -1,15 +1,12 @@
 import { Link } from "react-router-dom";
 import heroImage from "../../assets/hero.jpg";
-import { projects } from "../../data/projects";
 import { talks } from "../../data/talks";
 import { articles } from "../../data/articles";
-import ProjectCard from "../../components/projectcard/projectcard";
 import styles from "./home.module.css";
 
 export default function Home() {
-  const featuredProjects = projects.slice(0, 2);
-  const featuredTalks = talks.slice(0, 4);
-  const featuredArticles = articles.slice(0, 3);
+  const featuredTalks = talks.filter((talk) => talk.featured).slice(0, 3);
+  const latestArticles = articles.slice(0, 3);
 
   return (
     <div>
@@ -35,64 +32,80 @@ export default function Home() {
             <span className={styles.chip}>Public speaker</span>
           </div>
           <div className={styles.ctas}>
-            <Link to="/projects" className={styles.primaryCta}>
-              see my projects →
+            <Link to="/talks" className={styles.primaryCta}>
+              see my talks →
             </Link>
-            <Link to="/research" className={styles.secondaryCta}>
-              more about me →
+            <Link to="/writing" className={styles.secondaryCta}>
+              read my writing →
             </Link>
           </div>
         </div>
       </div>
 
-      <div className={styles.sectionWide}>
+      <section className={styles.section}>
         <div className={styles.sectionHeader}>
-          <h2 className={styles.sectionTitle}>Featured projects</h2>
-          <Link to="/projects" className={styles.sectionLink}>
-            see all projects →
+          <h2 className={styles.sectionTitle}>Talks</h2>
+          <Link to="/talks" className={styles.sectionLinkTeal}>
+            all talks →
           </Link>
         </div>
-        <div className={styles.projectGrid}>
-          {featuredProjects.map((project) => (
-            <ProjectCard key={project.id} project={project} linkTo="/projects" />
-          ))}
-        </div>
-      </div>
-
-      <div className={styles.twoCol}>
-        <div>
-          <div className={styles.sectionHeader}>
-            <h2 className={styles.sectionTitleSm}>Recent talks</h2>
-            <Link to="/talks" className={styles.sectionLinkTeal}>
-              all talks →
-            </Link>
-          </div>
+        <div className={styles.talkGrid}>
           {featuredTalks.map((talk) => (
-            <Link to="/talks" key={`${talk.year}-${talk.title}`} className={styles.listRow}>
-              <div className={styles.listYearTeal}>{talk.year}</div>
-              <div>
-                <div className={styles.listTitle}>{talk.title}</div>
-                <div className={styles.listSub}>{talk.venue}</div>
+            <Link to="/talks" key={`${talk.year}-${talk.title}`} className={styles.talkCard}>
+              <img src={talk.image} alt="" loading="lazy" className={styles.talkImage} />
+              <div className={styles.talkBody}>
+                <div className={styles.talkMeta}>
+                  {talk.venue} · {talk.year}
+                </div>
+                <h3 className={styles.talkTitle}>{talk.title}</h3>
               </div>
             </Link>
           ))}
         </div>
-        <div>
-          <div className={styles.sectionHeader}>
-            <h2 className={styles.sectionTitleSm}>Latest writing</h2>
-            <Link to="/writing" className={styles.sectionLink}>
-              all writing →
-            </Link>
-          </div>
-          {featuredArticles.map((article) => (
-            <Link to="/writing" key={article.title + article.date} className={styles.listRowNoGrid}>
-              <div className={styles.listTitle}>{article.title}</div>
-              <div className={styles.listSub}>{article.desc}</div>
-              <div className={styles.listDate}>{article.date}</div>
-            </Link>
+      </section>
+
+      <section className={styles.section}>
+        <div className={styles.sectionHeader}>
+          <h2 className={styles.sectionTitle}>Latest writing</h2>
+          <Link to="/writing" className={styles.sectionLink}>
+            all writing →
+          </Link>
+        </div>
+        <div className={styles.articleGrid}>
+          {latestArticles.map((article) => (
+            <a
+              key={article.mediumUrl}
+              href={article.mediumUrl}
+              target="_blank"
+              rel="noreferrer"
+              className={styles.articleCard}
+            >
+              <img src={article.image} alt="" loading="lazy" className={styles.articleImage} />
+              <div className={styles.articleBody}>
+                <div className={styles.articleDate}>{article.date}</div>
+                <h3 className={styles.articleTitle}>{article.title}</h3>
+                <p className={styles.articleDesc}>{article.desc}</p>
+                <div className={styles.articleMore}>read on Medium ↗</div>
+              </div>
+            </a>
           ))}
         </div>
-      </div>
+      </section>
+
+      <section className={styles.section}>
+        <div className={styles.invite}>
+          <h2 className={styles.sectionTitle}>Looking for a speaker?</h2>
+          <Link to="/contact" className={styles.primaryCta}>
+            invite me to speak →
+          </Link>
+        </div>
+        <p className={styles.projectsLine}>
+          I also build things on the side.{" "}
+          <Link to="/projects" className={styles.sectionLink}>
+            see my projects →
+          </Link>
+        </p>
+      </section>
     </div>
   );
 }

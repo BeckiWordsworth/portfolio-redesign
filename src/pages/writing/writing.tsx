@@ -14,16 +14,22 @@ export default function Writing() {
         </a>
       </p>
       {articles.map((article) => (
-        <div key={article.title + article.date} className={styles.row}>
+        <a
+          key={article.title + article.date}
+          href={article.mediumUrl}
+          target="_blank"
+          rel="noreferrer"
+          className={styles.row}
+        >
           <div className={styles.thumb}>
             <ImagePlaceholder label="medium" image={article.image} height={72} />
           </div>
           <div className={styles.content}>
-            <div className={styles.title}>{article.title}</div>
+            <div className={styles.title}>{article.title} ↗</div>
             <div className={styles.desc}>{article.desc}</div>
             <div className={styles.date}>{article.date}</div>
           </div>
-        </div>
+        </a>
       ))}
     </div>
   );

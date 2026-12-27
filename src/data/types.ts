@@ -18,6 +18,8 @@ export interface Talk {
   title: string;
   venue: string;
   image?: string;
+  /** Show on the home page. The first featured talk gets the large card. */
+  featured?: boolean;
 }
 
 export interface Article {

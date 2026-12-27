@@ -10,7 +10,15 @@ import compliance from "../assets/compliance.webp";
 import modular from "../assets/modular.webp";
 import help from "../assets/help.webp";
 
+// Newest first: the home page shows the first three.
 export const articles: Article[] = [
+  {
+    title: "When “Good UX” Isn’t Enough",
+    mediumUrl: "https://medium.com/@becki.wordsworth/when-good-ux-isnt-enough-94c0977c7772",
+    desc: "Most software is designed for efficiency but When you’re building in a mental health context, that model doesn't always fit.",
+    date: "Jun 2026",
+    image: goodUx,
+  },
   {
     title: "Type Safety vs Velocity: Lessons from Using Rust at a Startup",
     mediumUrl:
@@ -20,13 +28,13 @@ export const articles: Article[] = [
     image: velocityVsType,
   },
   {
-    title: "When “Good UX” Isn’t Enough",
-    mediumUrl: "https://medium.com/@becki.wordsworth/when-good-ux-isnt-enough-94c0977c7772",
-    desc: "Most software is designed for efficiency but When you’re building in a mental health context, that model doesn't always fit.",
-    date: "Jun 2026",
-    image: goodUx,
+    title: "Compliance Without Compromise: Building Agile, High-Quality Products in Regulated Environments",
+    mediumUrl:
+      "https://medium.com/@becki.wordsworth/compliance-without-compromise-building-agile-high-quality-products-in-regulated-environments-e16050db6a44",
+    desc: "Compliance Without Compromise: Building Agile, High-Quality Products in Regulated Environments",
+    image: compliance,
+    date: "Mar 2025",
   },
-
   {
     title: "The Case for the Modular Monolith in Modern Software Architecture",
     mediumUrl:
@@ -43,16 +51,9 @@ export const articles: Article[] = [
     date: "Mar 2024",
   },
   {
-    title: "Compliance Without Compromise: Building Agile, High-Quality Products in Regulated Environments",
-    mediumUrl:
-      "https://medium.com/@becki.wordsworth/compliance-without-compromise-building-agile-high-quality-products-in-regulated-environments-e16050db6a44",
-    desc: "Compliance Without Compromise: Building Agile, High-Quality Products in Regulated Environments",
-    image: compliance,
-    date: "Mar 2025",
-  },
-  {
     title: "Cracking the Code: Navigating the First Week as a Junior Developer",
-    mediumUrl: "https://medium.com/@becki.wordsworth/navigating-technical-debt-as-a-engineering-leader-eaca48a84cc1",
+    // TODO: replace the profile link with this article's own URL
+    mediumUrl: "https://medium.com/@becki.wordsworth",
     desc: "Joining an organisation as a junior developer can bring with it a number of questions and the biggest one is often ‘what is expected of me? Your are likely navigating a full team of developers, of various levels, for the first time ...",
     image: junior,
     date: "Nov 2023",

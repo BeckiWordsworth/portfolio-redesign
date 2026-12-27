@@ -1,6 +1,8 @@
 .hero {
   display: grid;
-  grid-template-columns: 1fr 1.1fr;
+  /* Page margin + 420px photo + 48px padding, so the photo's left edge lines up
+     with the sections below. The percentage cap keeps room for the text. */
+  grid-template-columns: min(calc(max(40px, (100% - 1120px) / 2) + 468px), 47.6%) 1fr;
   min-height: 640px;
   background: var(--color-navy);
 }
@@ -8,17 +10,17 @@
 .heroImageWrap {
   position: relative;
   background: var(--color-navy-deep);
-  padding: 48px;
+  padding: 48px 48px 48px 40px;
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-end;
   overflow: hidden;
 }
 
 .orbit {
   position: absolute;
   top: 60px;
-  left: 60px;
+  right: min(433px, calc(100% - 130px));
   width: 70px;
   height: 70px;
   border: 1.5px solid oklch(68% 0.16 40 / 0.4);
@@ -131,10 +133,14 @@
   color: var(--color-accent);
 }
 
-.sectionWide {
+.section {
   max-width: 1200px;
   margin: 0 auto;
   padding: 80px 40px 0;
+}
+
+.section:last-child {
+  padding-bottom: 80px;
 }
 
 .sectionHeader {
@@ -147,11 +153,6 @@
 
 .sectionTitle {
   font-size: 28px;
-  font-weight: 600;
-}
-
-.sectionTitleSm {
-  font-size: 24px;
   font-weight: 600;
 }
 
@@ -169,7 +170,7 @@
 
 .sectionLinkTeal {
   cursor: pointer;
-  font-size: 13px;
+  font-size: 14px;
   color: var(--color-teal-strong);
   font-weight: 600;
   white-space: nowrap;
@@ -179,59 +180,139 @@
   color: var(--color-teal-strong-hover);
 }
 
-.projectGrid {
+.talkGrid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: repeat(2, 1fr);
   gap: 28px;
 }
 
-.twoCol {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 80px 40px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 60px;
+.talkCard,
+.articleCard {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--color-surface);
+  transition: border-color 0.15s ease;
 }
 
-.listRow {
-  cursor: pointer;
-  display: grid;
-  grid-template-columns: 56px 1fr;
-  gap: 18px;
-  padding: 18px 0;
-  border-top: 1px solid var(--color-border);
+.talkCard:first-child {
+  grid-row: span 2;
 }
 
-.listRowNoGrid {
-  cursor: pointer;
-  display: block;
-  padding: 18px 0;
-  border-top: 1px solid var(--color-border);
+.talkCard:hover {
+  border-color: var(--color-teal);
 }
 
-.listYearTeal {
+.articleCard:hover {
+  border-color: var(--color-accent);
+}
+
+.talkImage {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  object-position: center 68%;
+}
+
+.talkCard:first-child .talkImage {
+  flex: 1 1 0px;
+  height: auto;
+  min-height: 0;
+  object-position: center top;
+}
+
+.talkBody {
+  padding: 20px 24px 24px;
+}
+
+.talkMeta {
   font-family: var(--font-mono);
-  font-size: 13px;
+  font-size: 12px;
   color: var(--color-teal-strong);
+  margin-bottom: 8px;
 }
 
-.listTitle {
+.talkTitle {
+  font-size: 17px;
+  line-height: 1.35;
   font-weight: 600;
-  font-size: 15.5px;
 }
 
-.listSub {
-  color: var(--color-muted);
-  font-size: 13.5px;
-  margin-top: 3px;
+.talkCard:first-child .talkTitle {
+  font-size: 26px;
+  line-height: 1.25;
 }
 
-.listDate {
+.articleGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.articleImage {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.articleBody {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.articleDate {
   font-family: var(--font-mono);
-  font-size: 11.5px;
-  color: var(--color-muted-2);
-  margin-top: 6px;
+  font-size: 12px;
+  color: var(--color-muted);
+  margin-bottom: 8px;
+}
+
+.articleTitle {
+  font-size: 19px;
+  line-height: 1.3;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.articleDesc {
+  color: var(--color-muted);
+  font-size: 14.5px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+
+.articleMore {
+  margin-top: auto;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-accent-strong);
+}
+
+.invite {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 40px 48px;
+  border-radius: 16px;
+  background: var(--color-navy);
+  color: var(--color-on-navy-strong);
+}
+
+.projectsLine {
+  margin-top: 32px;
+  font-size: 15px;
+  color: var(--color-muted);
 }
 
 @media (max-width: 860px) {
@@ -240,22 +321,37 @@
     min-height: auto;
   }
   .heroImageWrap {
-    padding: 32px;
+    justify-content: flex-start;
+    padding: 32px 40px;
   }
   .heroImage {
     height: 320px;
   }
   .heroCopy {
-    padding: 48px 32px;
+    padding: 48px 40px;
   }
   .headline {
     font-size: 36px;
   }
-  .projectGrid {
+  .talkGrid,
+  .articleGrid {
     grid-template-columns: 1fr;
+    grid-template-rows: none;
   }
-  .twoCol {
-    grid-template-columns: 1fr;
-    gap: 40px;
+  .talkCard:first-child {
+    grid-row: auto;
+  }
+  .talkImage {
+    height: 190px;
+  }
+  .talkCard:first-child .talkImage {
+    flex: none;
+    height: 240px;
+  }
+  .talkCard:first-child .talkTitle {
+    font-size: 21px;
+  }
+  .invite {
+    padding: 32px;
   }
 }

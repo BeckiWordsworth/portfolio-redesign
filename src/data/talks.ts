@@ -20,18 +20,21 @@ export const talks: Talk[] = [
     year: "Sept 2026",
     title: "The Hard Calls: Leadership, Missteps, and What You Don't Say Out Loud",
     image: craftcon,
+    featured: true,
     venue: "CTO Craft Con: Amsterdam",
   },
   {
     year: "Oct 2025",
     title: "Building Confidence in Code: The Journey, One Step at a Time",
     image: confidence,
+    featured: true,
     venue: "Tjejer kodar's 10-year birthday event",
   },
   {
     year: "May 2025",
     title: "Handling Big Data Without Big Problems: Designing Scalable Web Architecture for Complex Data",
     image: data,
+    featured: true,
     venue: "Data Innovation Summit",
   },
 

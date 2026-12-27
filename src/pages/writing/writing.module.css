@@ -33,6 +33,11 @@
   font-weight: 600;
   font-size: 18px;
   margin-bottom: 6px;
+  transition: color 0.15s ease;
+}
+
+.row:hover .title {
+  color: var(--color-accent-strong);
 }
 
 .desc {

@@ -3,10 +3,10 @@ import styles from "./header.module.css";
 
 const links = [
   { to: "/about", label: "about" },
-  { to: "/projects", label: "projects" },
   { to: "/talks", label: "talks" },
   { to: "/writing", label: "writing" },
   { to: "/research", label: "research" },
+  { to: "/projects", label: "projects" },
   { to: "/contact", label: "contact" },
 ];
 
