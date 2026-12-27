@@ -12,6 +12,7 @@ export default function ImagePlaceholder({ label, image, height = 220 }: ImagePl
       <img
         src={image}
         alt={label}
+        loading="lazy"
         className={styles.image}
         style={{ height }}
       />

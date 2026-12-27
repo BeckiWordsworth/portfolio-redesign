@@ -1,11 +1,14 @@
 import { Link } from "react-router-dom";
 import heroImage from "../../assets/hero.jpg";
+import { projects } from "../../data/projects";
 import { talks } from "../../data/talks";
 import { articles } from "../../data/articles";
+import ProjectCard from "../../components/projectcard/projectcard";
 import styles from "./home.module.css";
 
 export default function Home() {
   const featuredTalks = talks.filter((talk) => talk.featured).slice(0, 3);
+  const featuredProjects = projects.slice(0, 3);
   const latestArticles = articles.slice(0, 3);
 
   return (
@@ -93,18 +96,26 @@ export default function Home() {
       </section>
 
       <section className={styles.section}>
+        <div className={styles.sectionHeader}>
+          <h2 className={styles.sectionTitle}>Things I've built</h2>
+          <Link to="/projects" className={styles.sectionLink}>
+            all projects →
+          </Link>
+        </div>
+        <div className={styles.projectGrid}>
+          {featuredProjects.map((project) => (
+            <ProjectCard key={project.id} project={project} linkTo="/projects" />
+          ))}
+        </div>
+      </section>
+
+      <section className={styles.section}>
         <div className={styles.invite}>
           <h2 className={styles.sectionTitle}>Looking for a speaker?</h2>
           <Link to="/contact" className={styles.primaryCta}>
-            invite me to speak →
+            Send me a message →
           </Link>
         </div>
-        <p className={styles.projectsLine}>
-          I also build things on the side.{" "}
-          <Link to="/projects" className={styles.sectionLink}>
-            see my projects →
-          </Link>
-        </p>
       </section>
     </div>
   );

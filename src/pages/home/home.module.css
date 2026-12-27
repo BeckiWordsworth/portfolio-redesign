@@ -246,7 +246,8 @@
   line-height: 1.25;
 }
 
-.articleGrid {
+.articleGrid,
+.projectGrid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 28px;
@@ -309,12 +310,6 @@
   color: var(--color-on-navy-strong);
 }
 
-.projectsLine {
-  margin-top: 32px;
-  font-size: 15px;
-  color: var(--color-muted);
-}
-
 @media (max-width: 860px) {
   .hero {
     grid-template-columns: 1fr;
@@ -334,7 +329,8 @@
     font-size: 36px;
   }
   .talkGrid,
-  .articleGrid {
+  .articleGrid,
+  .projectGrid {
     grid-template-columns: 1fr;
     grid-template-rows: none;
   }
